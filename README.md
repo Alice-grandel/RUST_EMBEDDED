@@ -15,9 +15,8 @@
 
 <p align="center">
   <br>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Arduino_Logo.svg" height="100" alt="Arduino Logo"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Rustacean-orig-noshadow.svg/320px-Rustacean-orig-noshadow.svg.png" width="150" alt="Rustacean" title="Rust" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" height="100" alt="Rust Logo"/>
 
 </p>
 
@@ -25,10 +24,7 @@
 
 ## 🌟 Sobre o projeto
 
-Este repositório é uma coleção dos meus experimentos usando **Rust** com **Arduino** — Ainda não sei se quero trabalhar com embarcados, mas eu quero:
-
-> **Aprender algo difícil, diferente e me tornar uma desenvolvedora melhor.**  
-> E isso aqui é diferente de tudo que já fiz. 💡
+Este repositório é uma coleção dos meus estudos e experimentos com **Rust** para sistemas embarcados utilizando desde o BARE-METAL até RTOS💡
 
 ---
 
@@ -48,22 +44,12 @@ Este repositório é uma coleção dos meus experimentos usando **Rust** com **A
 Em teoria, **sim**, mas **não é recomendado**.  
 O **Arduino Uno** utiliza a arquitetura **AVR (8 bits)**, que tem suporte limitado e menos ativo dentro do ecossistema Rust. Isso significa que você precisaria de ajustes específicos, e muitas bibliotecas modernas não funcionam bem nesse ambiente.
 
-👉 Se o objetivo é aprender Rust embarcado de forma prática e escalável, prefira **MCUs baseadas em ARM** ou **Xtensa (ESP)**:
+👉 Se o objetivo é aprender Rust embarcado de forma prática e escalável, prefira **MCUs baseadas em ARM**, **Xtensa**, **RISC-V**:
 
 - **STM32** → Excelente para aprendizado bare-metal e projetos industriais  
 - **Raspberry Pi** → Ótima comunidade, documentação extensa e custo acessível  
-- **ESP32** → Talvez a **melhor opção quem quer começar**, pois possui suporte mais próximo do `std` e `main` diferente do stm32, alem do **Wi-Fi e Bluetooth integrados** ela tem bibliotecas prontas para rede
-
-⚡ **Resumo:**  
-Não use **AVR (Arduino Uno)** apenas se quiser experimentar por curiosidade.  
-Para projetos sérios em Rust, escolha sempre **ARM (STM32, Raspberry pi)** ou **ESP32**, que oferecem muito mais compatibilidade e recursos.
-
-
-
-**➡️ Por que você começou embarcados com rust e não C/C++ que é o padrão de mercado a anos e ainda tem mais conteudo mais conteudo disponivel online pra qualquer iniciante?**  <br>
-Porque eu amo rust, só tenho mais preferencia msm é um conhecimento tecnico raro, poucas pessoas no mundo hj exploram rust ainda mais nivel embarcados bare-metal, ela é segura, moderna e bem complexa, tem uma sintaxe gostosa e é uma alternativa bem melhor doq c++ pra começar, ela me atrai me desafia de vdd. 🦀
-
----
+- **ESP32** → Talvez a **melhor opção para começar**, pois possui suporte mais próximo do `std` e `main` diferente do stm32, alem do **Wi-Fi e Bluetooth integrados** ela tem bibliotecas prontas para rede
+  
 ## 🛠️ Tecnologias e ferramentas
 
 | Tecnologia | Descrição |
@@ -75,7 +61,6 @@ Porque eu amo rust, só tenho mais preferencia msm é um conhecimento tecnico ra
 | 🧠 **Sistemas Operacionais: | arch-linux / Windows / macOS
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Arduino_Logo.svg" height="100" alt="Arduino Logo"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" height="100" alt="Rust Logo"/>
 </p>
