@@ -69,23 +69,16 @@ Porque eu amo rust, só tenho mais preferencia msm é um conhecimento tecnico ra
 | Tecnologia | Descrição |
 |------------|-----------|
 | 🦀 **Rust** | Linguagem moderna, segura e poderosa para sistemas de baixo nível |
-| ⚡ **Esp32 /   ARM-STM32F303RE / RASPBERRY PI**  | Microcontroladores usados nos testes |
+| ⚡ **MICROCONTROLADORES**: ARM/ESP32 / ARM-STM32F303RE / ARM-STM32G431KB / ARM-STM32F407 vet6/vgt6 / RASPBERRY PI**
 | 👨‍💻 **Ambiente de Desenvolvimento** | (https://code.visualstudio.com/ +   https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) |
 | 🐳 **Containerização** |https://www.docker.com/products/docker-desktop/ |
-| 🧠 **Sistemas Operacionais: | arch-linux e kali-linux
+| 🧠 **Sistemas Operacionais: | arch-linux / Windows / macOS
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Arduino_Logo.svg" height="100" alt="Arduino Logo"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" height="100" alt="Rust Logo"/>
 </p>
-
-
-## 🛠️ Projetos:
-- [CARRO ROBO DESENVOLVIDO EM Rust:]
-- [BRAÇO ROBOTICO: ](https://github.com/Alice-grandel/Garra-robotica)
-- [SERVIDOR DESENVOLVIMENTO EM RUST]([https://github.com/Alice-grandel/SISTEMA-OPERECIONAL-RASPBARRY.RS](https://github.com/Alice-grandel/SERVIDOR))
-- [ARANHA-ROBO COM SENSOR ULTRASSONICO E CONTROLE REMOTO]
 
 ---
 
@@ -102,24 +95,6 @@ Porque eu amo rust, só tenho mais preferencia msm é um conhecimento tecnico ra
 - [Placa ARM STM32 (mercado-livre)](https://produto.mercadolivre.com.br/MLB-777789737-stm32f103c8t6-arm-stm32-microcontrolador-_JM)
 - [SOLDAR BARRAS DE PINOS DO ARDUINO ARM: (YouTube)](https://www.youtube.com/shorts/EhAbcc_Fgtc?feature=share)
 - [CONFIGURAR AMBIENTE](https://github.com/Alice-grandel/config-ferrugem-arduino.git)
-
----
-
-## 📚 O que estou estudando
-
-- Fundamentos de **Rust embarcado**
-- Projetos e crates como `embedded-hal`, `avr-device` e `panic-halt`
-- Lógica digital aplicada em código
-- Datasheets dos chips AVR e ARM
-
----
-
-## ✅ Conquistas até agora
-
-- 💡 LED piscando com Rust
-- 🔌 Comunicação serial com `avr-hal`
-- ⚙️ Manipulação de registradores com segurança
-- 🔧 Setup funcional com Rust e Arduino
 
 ---
 
