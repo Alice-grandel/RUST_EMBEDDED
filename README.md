@@ -54,9 +54,9 @@ O **Arduino Uno** utiliza a arquitetura **AVR (8 bits)**, que tem suporte limita
 
 | Tecnologia | Descrição |
 |------------|-----------|
-| 🦀 **Rust** | Linguagem moderna, segura e poderosa para sistemas de baixo nível |
-| ⚡ **MICROCONTROLADORES**: ARM/ESP32 / ARM-STM32F303RE / ARM-STM32G431KB / ARM-STM32F407 vet6/vgt6 / RASPBERRY PI**
-| 👨‍💻 **Ambiente de Desenvolvimento** | (https://code.visualstudio.com/ +   https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) |
+| 🦀 **Rust** | **Linguagem moderna, segura e poderosa para sistemas de baixo nível** |
+| ⚡ **MICROCONTROLADORES**: | **ARM/ESP32 / ARM-STM32F303RE / ARM-STM32G431KB / ARM-STM32F407 vet6/vgt6 /**
+| 👨‍💻 **Ambiente de Desenvolvimento** | **NEOVIM** / **STM32CUBEIDE**|
 | 🐳 **Containerização** |https://www.docker.com/products/docker-desktop/ |
 | 🧠 **Sistemas Operacionais: | arch-linux / Windows / macOS
 
